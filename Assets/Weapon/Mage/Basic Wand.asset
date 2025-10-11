@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 645ea56b2e7298645bfd2dd4a3939c75, type: 3}
+  m_Name: Basic Wand
+  m_EditorClassIdentifier: 
+  description: 
+  weaponSlotAvailable: 1
+  combatSkill: {fileID: 11400000, guid: dbdf436ffc487344c803de755725fcff, type: 2}
+  shieldSkill: {fileID: 11400000, guid: 3fa1373d11a322c439d3e08454add61f, type: 2}
+  utilitySkill: {fileID: 11400000, guid: bb8af0ec67788284e8143fa35df47dd9, type: 2}
+  trapSkill: {fileID: 11400000, guid: f467a43a48757a340b356921a05dab37, type: 2}
+  orbPrefab: {fileID: -5755916447122071083, guid: e4a22a4ba831d7c498d267f267619e32, type: 3}
+  elementalAffinity: 0
+  orbitalMaxCount: 4
